@@ -1971,6 +1971,12 @@ strong {
     display: block;
     margin: 80px auto;
 }
+video {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+  background-color: #000;
+}
 @media (max-width: 1440px) {
     .video-container {
     margin: 80px auto;
